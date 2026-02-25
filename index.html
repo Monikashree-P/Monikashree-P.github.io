@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monikashree P | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ================= GLOBAL ================= */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(120deg,#eef2ff,#f8f9ff);
+color:#222;
+overflow-x:hidden;
+}
+
+/* ================= BACKGROUND BLOBS ================= */
+.bg{
+position:fixed;
+width:450px;
+height:450px;
+border-radius:50%;
+filter:blur(120px);
+z-index:-1;
+animation:float 8s infinite alternate;
+}
+.bg1{background:#4e73df; top:-150px; left:-100px;}
+.bg2{background:#6f42c1; bottom:-150px; right:-100px;}
+
+@keyframes float{
+from{transform:translateY(0);}
+to{transform:translateY(60px);}
+}
+
+/* ================= NAV ================= */
+nav{
+position:fixed;
+width:100%;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,0.6);
+backdrop-filter:blur(15px);
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+z-index:1000;
+}
+
+nav h2{color:#4e73df;font-weight:700;}
+
+nav ul{display:flex; list-style:none;}
+nav ul li{margin-left:25px;}
+nav ul li a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:0.3s;
+}
+nav ul li a:hover{color:#6f42c1;}
+
+/* ================= HERO ================= */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+.hero h1{font-size:55px;color:#4e73df;}
+.hero span{color:#6f42c1;}
+.hero p{margin-top:15px;font-size:22px;}
+
+.btn{
+margin-top:30px;
+padding:12px 28px;
+border:none;
+border-radius:30px;
+background:linear-gradient(45deg,#4e73df,#6f42c1);
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+.btn:hover{
+transform:scale(1.05);
+box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* ================= SECTION ================= */
+section{padding:100px 10%;}
+.section-title{
+text-align:center;
+font-size:34px;
+margin-bottom:60px;
+color:#4e73df;
+}
+
+/* ================= GRID ================= */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+/* ================= CARD ================= */
+.card{
+background:rgba(255,255,255,0.9);
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.05);
+transition:0.4s;
+opacity:0;
+transform:translateY(50px);
+}
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+.show{
+opacity:1;
+transform:translateY(0);
+transition:1s;
+}
+
+/* ================= TIMELINE ================= */
+.timeline{
+border-left:4px solid #6f42c1;
+padding-left:30px;
+}
+.timeline-item{
+margin-bottom:30px;
+}
+
+/* ================= SKILLS ================= */
+.skill{margin-bottom:20px;}
+.skill-name{margin-bottom:5px;font-weight:600;}
+.progress{
+background:#e0e0ff;
+height:8px;
+border-radius:10px;
+overflow:hidden;
+}
+.progress-bar{
+height:100%;
+width:0;
+background:linear-gradient(45deg,#4e73df,#6f42c1);
+transition:1.5s;
+}
+
+/* ================= CONTACT ================= */
+.contact{
+text-align:center;
+background:linear-gradient(45deg,#4e73df,#6f42c1);
+color:white;
+padding:60px 20px;
+border-radius:30px 30px 0 0;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#222;
+color:white;
+}
+
+/* ================= TOP BUTTON ================= */
+#topBtn{
+position:fixed;
+bottom:30px;
+right:30px;
+padding:12px 18px;
+border:none;
+border-radius:50%;
+background:#6f42c1;
+color:white;
+cursor:pointer;
+display:none;
+}
+
+</style>
+</head>
+<body>
+
+<div class="bg bg1"></div>
+<div class="bg bg2"></div>
+
+<nav>
+<h2>Monikashree</h2>
+<ul>
+<li><a href="#objective">Objective</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+<h1>Hi, I'm <span>Monikashree P</span></h1>
+<p id="typing"></p>
+<button class="btn" onclick="window.open('resume.pdf')">Download Resume</button>
+</div>
+
+<section id="objective">
+<h2 class="section-title">Career Objective</h2>
+<div class="grid">
+<div class="card">
+To begin my career in a challenging entry-level position where I can apply my skills and knowledge, grow professionally, and contribute to the success of the organization through hard work and dedication.
+</div>
+</div>
+</section>
+
+<section id="education">
+<h2 class="section-title">Education</h2>
+<div class="timeline">
+<div class="timeline-item">
+<h3>B.E Computer Science and Engineering</h3>
+<p>M.Kumarasamy College of Engineering (2023–2027)</p>
+<p>CGPA: 7.212</p>
+</div>
+<div class="timeline-item">
+<h3>Higher Secondary School Certificate</h3>
+<p>Bharathi Matriculation Higher Secondary School (2022–2023)</p>
+<p>Aggregate: 79%</p>
+</div>
+<div class="timeline-item">
+<h3>Secondary School Leaving Certificate</h3>
+<p>Bharathi Matriculation Higher Secondary School (2020–2021)</p>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="section-title">Projects</h2>
+<div class="grid">
+<div class="card">
+<h3>Banking System Simulation</h3>
+<p>Simulates basic banking operations using Python and object-oriented programming.</p>
+</div>
+<div class="card">
+<h3>AI Powered Sign Language Translation</h3>
+<p>Recognizes and converts sign language gestures into spoken or written language using TensorFlow / PyTorch.</p>
+</div>
+</div>
+</section>
+
+<section id="experience">
+<h2 class="section-title">Internship Experience</h2>
+<div class="grid">
+<div class="card">
+<h3>ADHOC SOFTWARES, Coimbatore</h3>
+<p>Designed and developed a Quiz Application using Django.</p>
+<p>Implemented authentication, quiz creation, timed questions, and score evaluation.</p>
+<p>Worked on backend logic and frontend integration gaining full-stack experience.</p>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="section-title">Technical Skills</h2>
+<div class="grid">
+<div class="card">
+<div class="skill"><div class="skill-name">Python</div><div class="progress"><div class="progress-bar" data-progress="85"></div></div></div>
+<div class="skill"><div class="skill-name">Java</div><div class="progress"><div class="progress-bar" data-progress="75"></div></div></div>
+<div class="skill"><div class="skill-name">HTML/CSS</div><div class="progress"><div class="progress-bar" data-progress="90"></div></div></div>
+<div class="skill"><div class="skill-name">Django</div><div class="progress"><div class="progress-bar" data-progress="80"></div></div></div>
+</div>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Certifications</h2>
+<div class="grid">
+<div class="card">Coursera – Blockchain and its Applications (2025)</div>
+<div class="card">NPTEL – Design & Implementation of Human Computer Interface (2024)</div>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Co-Curricular & Extra-Curricular</h2>
+<div class="grid">
+<div class="card">Paper Presentation “SMART WEARABLES” – Karpagam College of Engineering (2024)</div>
+<div class="card">Front-end Fest – Nehru Institute of Engineering and Technology (2025)</div>
+<div class="card">Volunteered in College Events</div>
+<div class="card">1st Place in KALA UTSAV – Agaram Foundations (2019)</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact">
+<h2>Contact</h2>
+<p>Email: monikashreep2006@gmail.com</p>
+<p>Phone: +91 8838549394</p>
+</div>
+</section>
+
+<footer>© 2026 Monikashree P</footer>
+
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+
+/* Typing */
+const text=["Full Stack Developer","AI Enthusiast","UI/UX Designer"];
+let i=0,j=0,current="",isDeleting=false;
+function type(){
+if(i<text.length){
+if(!isDeleting && j<=text[i].length){
+current=text[i].substring(0,j++);
+}
+if(isDeleting && j>=0){
+current=text[i].substring(0,j--);
+}
+document.getElementById("typing").innerHTML=current;
+if(j==text[i].length){isDeleting=true;setTimeout(type,1000);return;}
+if(isDeleting && j==0){isDeleting=false;i++;if(i==text.length)i=0;}
+}
+setTimeout(type,isDeleting?50:100);
+}
+type();
+
+/* Scroll Reveal */
+const cards=document.querySelectorAll('.card');
+window.addEventListener('scroll',()=>{
+const trigger=window.innerHeight*0.85;
+cards.forEach(card=>{
+if(card.getBoundingClientRect().top<trigger){
+card.classList.add('show');
+}
+});
+});
+
+/* Skill Animation */
+window.addEventListener('scroll',()=>{
+document.querySelectorAll('.progress-bar').forEach(bar=>{
+if(bar.getBoundingClientRect().top<window.innerHeight){
+bar.style.width=bar.dataset.progress+"%";
+}
+});
+});
+
+/* Top Button */
+const topBtn=document.getElementById("topBtn");
+window.onscroll=function(){
+if(document.documentElement.scrollTop>300){
+topBtn.style.display="block";
+}else{
+topBtn.style.display="none";
+}
+};
+
+</script>
+
+</body>
+</html>
